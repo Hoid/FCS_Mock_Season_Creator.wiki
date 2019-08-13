@@ -1,0 +1,3 @@
+If you are experiencing problems with the app, the best way to fix things is most likely to exit the app and remove it from your multitasking menu. You can do this by tapping on the home button, or swiping up if you have a newer iPhone, and removing the app from the menu. This will soft reset the app and have it refresh once you open it again. 
+
+If you are still experiencing problems, please email fcsmockseasoncreator@gmail.com or leave a review on the app store. Thanks!
